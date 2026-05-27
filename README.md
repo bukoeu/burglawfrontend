@@ -132,6 +132,8 @@ npm run preview
 
 Deploy the dist folder to static hosting.
 
+For GitHub Pages CD, set Repository Settings -> Pages -> Source to Deploy from a branch and select `gh-pages` / `/ (root)`.
+
 ## Standalone GitHub Repo Setup
 
 If you want to publish only this folder as its own repository:
