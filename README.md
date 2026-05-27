@@ -2,7 +2,8 @@
 
 React + TypeScript frontend for the Austrian Civil Law assistant.
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/frontend-ts-rtk-ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/frontend-ts-rtk-ci.yml)
+[![CI](https://github.com/OWNER/REPO/actions/workflows/vitest-ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/vitest-ci.yml)
+[![CD](https://github.com/OWNER/REPO/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/deploy-pages.yml)
 [![Tests](https://img.shields.io/badge/tests-vitest-6E9F18)](https://vitest.dev/)
 [![Vite](https://img.shields.io/badge/vite-5.x-646CFF)](https://vitejs.dev/)
 [![React](https://img.shields.io/badge/react-18-61DAFB)](https://react.dev/)
