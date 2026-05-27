@@ -2,15 +2,15 @@
 
 React + TypeScript frontend for the Austrian Civil Law assistant.
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/vitest-ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/vitest-ci.yml)
-[![CD](https://github.com/OWNER/REPO/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/deploy-pages.yml)
+[![CI](https://github.com/bukoeu/burglawfrontend/actions/workflows/vitest-ci.yml/badge.svg)](https://github.com/bukoeu/burglawfrontend/actions/workflows/vitest-ci.yml)
+[![CD](https://github.com/bukoeu/burglawfrontend/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/bukoeu/burglawfrontend/actions/workflows/deploy-pages.yml)
 [![Tests](https://img.shields.io/badge/tests-vitest-6E9F18)](https://vitest.dev/)
 [![Vite](https://img.shields.io/badge/vite-5.x-646CFF)](https://vitejs.dev/)
 [![React](https://img.shields.io/badge/react-18-61DAFB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/typescript-5.x-3178C6)](https://www.typescriptlang.org/)
 [![Redux Toolkit](https://img.shields.io/badge/redux%20toolkit-2.x-764ABC)](https://redux-toolkit.js.org/)
 
-Note: Replace OWNER/REPO in the CI badge URL with your GitHub repository path.
+Badges are configured for: https://github.com/bukoeu/burglawfrontend
 
 ## Features
 
